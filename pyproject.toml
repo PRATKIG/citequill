@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "citequill"
+version = "0.1.0"
+description = "Fact-check AI-written articles against their sources: catch wrong numbers, contradictions and unsupported claims. Free Python CLI, runs offline with no AI model or API key."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["fact-checking", "llm", "ai-content", "hallucination-detection", "content-quality", "aio", "fact-checker", "python", "cli"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/citequill"
+
+[project.scripts]
+citequill = "citequill.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
